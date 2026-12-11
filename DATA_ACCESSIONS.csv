@@ -1,0 +1,17 @@
+Cohort,Domain,Repository,Accession,URL,Platform,Sample_Size,Primary_Reference
+E-MTAB-14039 (snRNA),Endometriosis,ArrayExpress/BioStudies,E-MTAB-14039,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-14039,10x Chromium snRNA-seq,"14 libs (13 unique donors; 52,721 nuclei)","Mareckova et al., Nat Genet 2024"
+E-MTAB-14039 (scRNA),Endometriosis,ArrayExpress/BioStudies,E-MTAB-14039,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-14039,10x Chromium scRNA-seq,4 normal libs = 1 donor (ES345; excluded),"Mareckova et al., Nat Genet 2024"
+GSE51981,Endometriosis,NCBI GEO,GSE51981,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51981,Affymetrix GPL570,148 (46 secretory Mild/ModSev; 68 Endo/UP),"Tamaresis et al., Endocrinology 2014"
+GSE6364,Endometriosis,NCBI GEO,GSE6364,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE6364,Affymetrix GPL570,37 (26 secretory),"Burney et al., Endocrinology 2007"
+GSE130435,Endometriosis,NCBI GEO,GSE130435,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130435,Bulk RNA-seq (FACS M1/M2),18,"Vallve-Juanico et al., Fertil Steril 2019"
+GSE78851,Adenomyosis,NCBI GEO,GSE78851,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78851,Affymetrix GPL6244,8 (3 Adeno vs 5 Ctrl),"Herndon et al., Reprod Sci 2016"
+GSE185392,Adenomyosis,NCBI GEO,GSE185392,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185392,Bulk RNA-seq (LH+7-9),20 (10 Adeno vs 10 Ctrl),"Prasnikar et al., Reprod Biol Endocrinol 2022"
+GSE190580,Adenomyosis,NCBI GEO,GSE190580,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190580,Bulk RNA-seq (Endo + Myo),22 (11 paired individuals),"Zhai et al., Reprod Biomed Online 2022"
+GSE193928,Adenomyosis/DIE/OE,NCBI GEO,GSE193928,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193928,Bulk RNA-seq,37 (excluded: decimal error + DIE n=4),NCBI GEO GSE193928
+GSE244236,Adenomyosis,NCBI GEO,GSE244236,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244236,Bulk RNA-seq (Organoids),"57 (29 MidSec, 28 Gest)","Juarez-Barber et al., Reprod Biol Endocrinol 2024"
+GSE172381,Pre-eclampsia,NCBI GEO,GSE172381,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE172381,Bulk RNA-seq (Prior sPE),40 (24 sPE vs 16 Ctrl),"Garrido-Gomez et al., eLife 2021"
+GSE60438,Pre-eclampsia,NCBI GEO,GSE60438,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60438,Illumina GPL10558/6884,77 + 48,"Yong et al., PLoS One 2015"
+GSE94643,Pre-eclampsia,NCBI GEO,GSE94643,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE94643,Affymetrix GPL16686 (LCM),16 (8 basalis: 4 sPE vs 4 preterm Ctrl),"Garrido-Gomez et al., PNAS 2017"
+Yang 2023,Pre-eclampsia,Author Repository,Yang2023_PE_decidua,https://www.frontiersin.org/articles/10.3389/fimmu.2023.1142273/full,10x Chromium scRNA-seq,"8 -> 7 clean maternal donors (16,068 cells)","Yang et al., Front Immunol 2023"
+GSE203507,Pre-eclampsia,NCBI GEO,GSE203507,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203507,Bulk RNA-seq (Placenta),57 (EOPE/FGR/iPTB/TB),"Ackerman et al., Hypertension 2023"
+GSE75010,Pre-eclampsia,NCBI GEO,GSE75010,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75010,Affymetrix GPL6244 (Placenta),157 (52 with UtPI Doppler),"Leavey et al., Hypertension 2016"

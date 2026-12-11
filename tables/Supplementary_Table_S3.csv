@@ -1,0 +1,8 @@
+"Contrast","obs_rho","null_SD","empP_2side","empP_1side"
+"PosCtrl_EOPE203_vs_EOPE75",0.4096,0.1982,0.036,0.022
+"Trap_E14_eMac_Unadj",0.1936,0.0923,0.012,0.007
+"Clean_E14_eMac_ClkHSP",0.0049,0.0501,0.9281,0.4625
+"Clean_GSE130435_SortedMac",-0.1022,0.0811,0.2498,0.8861
+"Clean_GSE185392_Adeno",0.0721,0.0606,0.2607,0.1249
+"Clean_GSE190580_Myo",0.0811,0.0976,0.4925,0.2398
+"Clean_GSE244236_GestClean",0.0831,0.1136,0.5095,0.2607
