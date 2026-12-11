@@ -2,7 +2,7 @@
 
 Reproducible analysis code, session metadata, and summary tables for:
 
-> **Endometriosis and adenomyosis do not share a non-pregnant endometrial or myometrial transcriptomic signature with pre-eclampsia: a 15-cohort analysis**
+> **Do endometriosis and adenomyosis exhibit a pre-eclampsia-like transcriptomic signature before pregnancy? A 15-cohort analysis**
 
 ## Repository Structure
 
